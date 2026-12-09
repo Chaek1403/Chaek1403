@@ -1,52 +1,56 @@
+**English** | [Русский](README.ru.md)
+
 # Daniil Shevchenko
 
-**Python Backend & Automation Developer** based in Almaty, Kazakhstan.  
-Focused on asynchronous Python, PostgreSQL, Linux audio/system tooling, Telegram ecosystems, and multi-model AI integrations.
+**IT Student & Systems-Focused Builder** based in Almaty, Kazakhstan.  
+Hands-on background in **Linux administration (Arch / Ubuntu), server & hosting setup, API/bot deployment, networking, PC hardware, Python (`Pyrogram`), C++, and Java basics**, combined with **AI-assisted product engineering** to architect, test, and ship working software.
 
-> Open to **Software Engineering Internships / Production Practice** and **Junior Python / Backend / Full-Stack** roles (Almaty / Hybrid / Remote).
-
----
-
-## Tech Stack
-
-| Domain | Technologies |
-| :--- | :--- |
-| **Backend & Async** | Python (`aiohttp`, `aiogram 3.x`, `Telethon`, `Flask`), REST APIs, WebSockets, SQLite |
-| **Databases & Security** | PostgreSQL (Supabase), Row-Level Security (RLS), `FOR UPDATE` locking, `bcrypt`, CSPRNG |
-| **AI & Audio Processing** | ONNX Runtime (`DeepFilterNet3`, `YAMNet`), Multi-LLM orchestration, Prompt Chaining, STT (`pydub`, `SpeechRecognition`) |
-| **Web & Automation** | HTML, CSS, JavaScript, Chrome Extensions (MV3), ETL / CSV processing, Cloud Hosting |
-| **Systems & Other** | Linux (Arch Linux, Ubuntu, PipeWire), PyQt6, Git, C++ (basics) |
+> Open to **Internships / Production Practice (Dec 14 – Jan 3)** and **Junior / Trainee roles** in Linux Systems Administration, IT Support (L2), Python Automation, or AI-Assisted Product Engineering (Almaty / Hybrid / Remote).
 
 ---
 
-## Featured Projects
+## Skills Breakdown
+
+### Core Skills (Hands-On)
+- **Systems, Servers & Infrastructure:** Linux (`Arch Linux`, `Ubuntu`), server & hosting setup, `PipeWire`, `systemd`, API & bot maintenance, networking basics, PC hardware diagnostics & assembly
+- **Programming:** Python (core, scripting, `Pyrogram`), C++ (fundamentals), Java (basics), Git
+- **Product Delivery:** Task decomposition, prompt/workflow orchestration, log-based root-cause troubleshooting on real OS/hardware, client communication
+
+### Project Stack (AI-Assisted Architecture & Integration)
+*Technologies architected, integrated, verified, and shipped into working products via AI-assisted workflows (directing AI implementation & verifying outputs rather than coding internals from scratch):*
+- **Web & Bots:** `aiohttp`, `aiogram 3.x`, `Telethon`, `Flask`, HTML/CSS/JS, Chrome Extensions (MV3)
+- **Data & AI Pipelines:** PostgreSQL (Supabase), SQLite, Multi-LLM API orchestration, ONNX Runtime (`DeepFilterNet3`, `YAMNet`), PyQt6, Cloud Hosting
+
+---
+
+## Shipped Projects
 
 ### 1. [SoundDJ-AI-Mixer-5.1](https://github.com/Chaek1403/SoundDJ-AI-Mixer-5.1)
-Real-time stereo-to-5.1 surround audio upmixer and DSP processor built for Linux.
-- **Architecture:** Low-latency audio routing over **PipeWire** with a desktop control UI in **PyQt6**.
-- **ML Pipeline:** Real-time inference via **ONNX Runtime** integrating **DeepFilterNet3** (speech enhancement/denoising) and **YAMNet** (audio event classification) for adaptive channel mixing.
+Real-time stereo-to-5.1 surround audio upmixer and DSP processor for Linux.
+- **My Role:** Product idea, system architecture, PipeWire audio routing setup, live testing on real hardware / Arch Linux, log-based issue isolation, and release packaging.
+- **Project Stack:** Python, PyQt6, PipeWire, ONNX Runtime (`DeepFilterNet3` + `YAMNet`).
 
 ### 2. Scout CRM — [Live Demo](https://scout-srm.s140301228.workers.dev)
-Full-stack CRM platform with Telegram bot integration and automated data ingestion.
-- **Database & Concurrency:** Built on **Supabase PostgreSQL** with strict **Row-Level Security (RLS)**, `bcrypt` hashing, CSPRNG token generation, and `SELECT ... FOR UPDATE` row-level locking to prevent race conditions.
-- **Services:** Cloud-hosted Mobile-First web interface, asynchronous **aiogram 3.x** Telegram bot for onboarding/admin, and Python GUI/CLI utilities for cleaning and normalizing CSV datasets.
+Internal CRM web platform paired with an onboarding/admin Telegram bot and CSV processing tools.
+- **My Role:** Product specification, security & workflow design, end-to-end testing, cloud deployment, and maintenance.
+- **Project Stack:** Supabase (PostgreSQL), Cloud-hosted Web UI, `aiogram 3.x`, Python CSV utilities.
 
 ### 3. Zetta AI Ecosystem & [Zetta Hikka AI Suite (VAWEIRR)](https://github.com/Chaek1403/VAWEIRR)
-Multi-model LLM integration ecosystem (Telegram bot + API + Hikka userbot module suite, 2022–2026).
-- **Orchestration:** Unified routing across **34–70+ LLM models** with provider fallback, rate limiting, SQLite state storage, and multimodal / voice STT (`pydub` + `SpeechRecognition`) support.
-- **Multi-Stage Prompt Chaining:** 3–4-stage processing pipelines (`Telethon` + `aiohttp`) over chunked `.txt` knowledge bases to handle complex tasks within 128k context constraints (including automated code generation, testing, security review, and `.py` module export).
-- **Autonomous Agents:** Context-isolated auto-responder with per-chat memory/filtering and buffered conversational agents.
+Multi-model LLM ecosystem (Telegram bot + API gateway + Hikka userbot modules, 2022–2026).
+- **My Role:** Multi-stage prompt chaining design (chunked `.txt` knowledge bases to work around 128k context limits), feature orchestration, server/API maintenance, user support, and community releases.
+- **Project Stack:** Python (`Telethon`, `aiohttp`), SQLite, STT (`pydub`, `SpeechRecognition`), 34–70+ LLM APIs.
 
 ### 4. Ctrl-Z Web Studio — [ctrl-z-kz.vercel.app](https://ctrl-z-kz.vercel.app)
-Commercial web development and full-cycle delivery for small and medium businesses.
+Commercial web development for small and medium businesses in Kazakhstan.
 - **Featured Case:** [aztecs.kz](https://aztecs.kz) — production website for a 2-branch business with ongoing feature development and client-driven customizations.
-- **Focus:** Fast Mobile-First frontends, responsive layouts, and lightweight web backends.
+- **My Role:** Client communication, requirements scoping, delivery, and post-launch support.
 
 ---
 
 ## Experience
-- **Auditor — IntelSide Analytics (Astana Hub Participant)** *(Jun 2026 – Sep 2026)*  
-  Field retail data verification and structured reporting under strict SLA deadlines.
+
+- **Auditor — IntelSide Analytics *(Astana Hub Participant)*** *(Jun 2026 – Sep 2026)*  
+  Field retail data collection and verification under strict reporting deadlines and operational SLAs.
 
 ---
 
