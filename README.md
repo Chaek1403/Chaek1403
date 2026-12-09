@@ -1,23 +1,23 @@
 **English** | [Русский](README.ru.md)
 
-# Daniil Shevchenko
+# Hi, I'm Daniil Shevchenko 👋
 
-**IT Student & Systems-Focused Builder** based in Almaty, Kazakhstan.  
-Hands-on background in **Linux administration (Arch / Ubuntu), server & hosting setup, API/bot deployment, networking, PC hardware, Python (`Pyrogram`), C++, and Java basics**, combined with **AI-assisted product engineering** to architect, test, and ship working software.
+I'm an **IT student (Software Engineering) and systems-oriented builder** based in Almaty, Kazakhstan.  
+I work hands-on with **Linux (`Arch Linux`, `Ubuntu`), server & hosting setup, API/bot maintenance, networking, PC hardware, Python (`Pyrogram`), C++ fundamentals, and basic Java** — and I use **AI-assisted development** to design, test, and ship real working software from idea to production.
 
-> Open to **Internships / Production Practice (Dec 14 – Jan 3)** and **Junior / Trainee roles** in Linux Systems Administration, IT Support (L2), Python Automation, or AI-Assisted Product Engineering (Almaty / Hybrid / Remote).
+> Currently open to **Internships / Production Practice (Dec 14 – Jan 3)** and **Junior / Trainee roles** in Linux Systems Administration, IT Support (L2), Python Automation, or AI-Assisted Product Development (Almaty / Hybrid / Remote).
 
 ---
 
 ## Skills Breakdown
 
 ### Core Skills (Hands-On)
-- **Systems, Servers & Infrastructure:** Linux (`Arch Linux`, `Ubuntu`), server & hosting setup, `PipeWire`, `systemd`, API & bot maintenance, networking basics, PC hardware diagnostics & assembly
+- **Systems, Servers & Infrastructure:** Linux (`Arch Linux`, `Ubuntu`), server & hosting setup, keeping APIs and Telegram bots running, networking fundamentals, PC hardware diagnostics & assembly
 - **Programming:** Python (core, scripting, `Pyrogram`), C++ (fundamentals), Java (basics), Git
-- **Product Delivery:** Task decomposition, prompt/workflow orchestration, log-based root-cause troubleshooting on real OS/hardware, client communication
+- **Product Delivery:** Task decomposition, multi-step AI workflow orchestration, log-based troubleshooting on real OS/hardware, client communication
 
 ### Project Stack (AI-Assisted Architecture & Integration)
-*Technologies architected, integrated, verified, and shipped into working products via AI-assisted workflows (directing AI implementation & verifying outputs rather than coding internals from scratch):*
+*Technologies I have designed, integrated, verified on target environments, and shipped into working products using AI as an implementation tool (without claiming from-scratch mastery of framework internals):*
 - **Web & Bots:** `aiohttp`, `aiogram 3.x`, `Telethon`, `Flask`, HTML/CSS/JS, Chrome Extensions (MV3)
 - **Data & AI Pipelines:** PostgreSQL (Supabase), SQLite, Multi-LLM API orchestration, ONNX Runtime (`DeepFilterNet3`, `YAMNet`), PyQt6, Cloud Hosting
 
@@ -54,7 +54,7 @@ Commercial web development for small and medium businesses in Kazakhstan.
 
 ---
 
-## Languages & Contact
+## Languages & Contacts
 
 - **Languages:** Russian (Native), English (B1), Kazakh (B1)
 - **Telegram:** [@procot1](https://t.me/procot1)
