@@ -1,62 +1,39 @@
 **English** | [Русский](README.ru.md)
 
-# Hi, I'm Daniil Shevchenko 👋
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=1200&color=2F81F7&vCenter=true&width=460&height=42&lines=Hi%2C+I%27m+Daniil+Shevchenko!" alt="Hi, I'm Daniil Shevchenko!" />
+</p>
 
-I'm an **IT student (Software Engineering) and systems-oriented builder** based in Almaty, Kazakhstan.  
-I work hands-on with **Linux (`Arch Linux`, `Ubuntu`), server & hosting setup, API/bot maintenance, networking, PC hardware, Python (`Pyrogram`), C++ fundamentals, and basic Java** — and I use **AI-assisted development** to design, test, and ship real working software from idea to production.
+👨‍💻 IT Student & Systems-Focused Builder  
+📍 Almaty, Kazakhstan  
+🎓 Eurasian Technical & Economic College (Software Engineering, 2029)  
+🏢 Ex-Auditor at **IntelSide Analytics** *(Astana Hub Participant, Jun–Sep 2026)*  
 
-> Currently open to **Internships / Production Practice (Dec 14 – Jan 3)** and **Junior / Trainee roles** in Linux Systems Administration, IT Support (L2), Python Automation, or AI-Assisted Product Development (Almaty / Hybrid / Remote).
-
----
-
-## Skills Breakdown
-
-### Core Skills (Hands-On)
-- **Systems, Servers & Infrastructure:** Linux (`Arch Linux`, `Ubuntu`), server & hosting setup, keeping APIs and Telegram bots running, networking fundamentals, PC hardware diagnostics & assembly
-- **Programming:** Python (core, scripting, `Pyrogram`), C++ (fundamentals), Java (basics), Git
-- **Product Delivery:** Task decomposition, multi-step AI workflow orchestration, log-based troubleshooting on real OS/hardware, client communication
-
-### Project Stack (AI-Assisted Architecture & Integration)
-*Technologies I have designed, integrated, verified on target environments, and shipped into working products using AI as an implementation tool (without claiming from-scratch mastery of framework internals):*
-- **Web & Bots:** `aiohttp`, `aiogram 3.x`, `Telethon`, `Flask`, HTML/CSS/JS, Chrome Extensions (MV3)
-- **Data & AI Pipelines:** PostgreSQL (Supabase), SQLite, Multi-LLM API orchestration, ONNX Runtime (`DeepFilterNet3`, `YAMNet`), PyQt6, Cloud Hosting
+> Open to **Internships / Production Practice (Dec 14 – Jan 3)** and **Junior / Trainee** roles in Linux Systems, IT Support (L2), Python Automation, or AI-Powered Product Development.
 
 ---
 
-## Shipped Projects
-
-### 1. [SoundDJ-AI-Mixer-5.1](https://github.com/Chaek1403/SoundDJ-AI-Mixer-5.1)
-Real-time stereo-to-5.1 surround audio upmixer and DSP processor for Linux.
-- **My Role:** Product idea, system architecture, PipeWire audio routing setup, live testing on real hardware / Arch Linux, log-based issue isolation, and release packaging.
-- **Project Stack:** Python, PyQt6, PipeWire, ONNX Runtime (`DeepFilterNet3` + `YAMNet`).
-
-### 2. Scout CRM — [Live Demo](https://scout-srm.s140301228.workers.dev)
-Internal CRM web platform paired with an onboarding/admin Telegram bot and CSV processing tools.
-- **My Role:** Product specification, security & workflow design, end-to-end testing, cloud deployment, and maintenance.
-- **Project Stack:** Supabase (PostgreSQL), Cloud-hosted Web UI, `aiogram 3.x`, Python CSV utilities.
-
-### 3. Zetta AI Ecosystem & [Zetta Hikka AI Suite (VAWEIRR)](https://github.com/Chaek1403/VAWEIRR)
-Multi-model LLM ecosystem (Telegram bot + API gateway + Hikka userbot modules, 2022–2026).
-- **My Role:** Multi-stage prompt chaining design (chunked `.txt` knowledge bases to work around 128k context limits), feature orchestration, server/API maintenance, user support, and community releases.
-- **Project Stack:** Python (`Telethon`, `aiohttp`), SQLite, STT (`pydub`, `SpeechRecognition`), 34–70+ LLM APIs.
-
-### 4. Ctrl-Z Web Studio — [ctrl-z-kz.vercel.app](https://ctrl-z-kz.vercel.app)
-Commercial web development for small and medium businesses in Kazakhstan.
-- **Featured Case:** [aztecs.kz](https://aztecs.kz) — production website for a 2-branch business with ongoing feature development and client-driven customizations.
-- **My Role:** Client communication, requirements scoping, delivery, and post-launch support.
+### 🛠️ Hands-On
+- **Languages:** Python (`Pyrogram`), C++ (fundamentals), Java (basics)
+- **Systems & Infra:** Linux (`Arch`, `Ubuntu`), server & hosting setup, API & bot maintenance, networking, PC hardware diagnostics & assembly, Git
+- **Workflow:** Task decomposition, log-based root-cause troubleshooting on real OS/hardware
 
 ---
 
-## Experience
-
-- **Auditor — IntelSide Analytics *(Astana Hub Participant)*** *(Jun 2026 – Sep 2026)*  
-  Field retail data collection and verification under strict reporting deadlines and operational SLAs.
+### ⚡ AI-Powered
+*Built, orchestrated, and shipped into production using AI-assisted development (directing implementation & verifying results on real environments):*
+- **Project Stack:** `aiohttp`, `aiogram 3.x`, `Telethon`, `Flask`, `PostgreSQL` (Supabase), `SQLite`, `ONNX Runtime`, `PyQt6`, `HTML/CSS/JS`, Chrome Extensions (MV3)
+- **Shipped:**
+  - **[SoundDJ-AI-Mixer-5.1](https://github.com/Chaek1403/SoundDJ-AI-Mixer-5.1)** — real-time stereo-to-5.1 PipeWire + ONNX audio upmixer for Linux
+  - **[Zetta Hikka AI Suite (VAWEIRR)](https://github.com/Chaek1403/VAWEIRR)** — multi-LLM userbot suite with 3–4-stage prompt chaining & STT
+  - **[Scout CRM](https://scout-srm.s140301228.workers.dev)** — CRM web app + `aiogram` bot + PostgreSQL (RLS) + CSV utilities
+  - **[Ctrl-Z Studio](https://ctrl-z-kz.vercel.app)** — commercial web delivery (featured case: [aztecs.kz](https://aztecs.kz))
+- 📄 **[All Projects & Architecture Notes →](#)** *(detailed single-page showcase — coming next)*
 
 ---
 
-## Languages & Contacts
-
-- **Languages:** Russian (Native), English (B1), Kazakh (B1)
+### 📫 Contacts
 - **Telegram:** [@procot1](https://t.me/procot1)
-- **Email:** [s140301228@gmail.com](mailto:s140301228@gmail.com)
+- **Email:** `s140301228@gmail.com`
 - **Portfolio:** [ctrl-z-kz.vercel.app](https://ctrl-z-kz.vercel.app)
+- **Languages:** Russian (Native), English (B1), Kazakh (B1)
