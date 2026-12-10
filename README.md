@@ -21,19 +21,19 @@
 ---
 
 ### ⚡ AI-Powered
-*Built, orchestrated, and shipped into production using AI-assisted development (directing implementation & verifying results on real environments):*
+*Built, orchestrated, tested in real environments, and shipped into production using AI-assisted development:*
 - **Project Stack:** `aiohttp`, `aiogram 3.x`, `Telethon`, `Flask`, `PostgreSQL` (Supabase), `SQLite`, `ONNX Runtime`, `PyQt6`, `HTML/CSS/JS`, Chrome Extensions (MV3)
 - **Shipped:**
   - **[SoundDJ-AI-Mixer-5.1](https://github.com/Chaek1403/SoundDJ-AI-Mixer-5.1)** — real-time stereo-to-5.1 PipeWire + ONNX audio upmixer for Linux
-  - **[Zetta Hikka AI Suite (VAWEIRR)](https://github.com/Chaek1403/VAWEIRR)** — multi-LLM userbot suite with 3–4-stage prompt chaining & STT
+  - **[Zetta && Hikka AI](https://github.com/Chaek1403/VAWEIRR)** — LLM aggregator (70+ models) as a Telegram bot and userbot with additional features.
   - **[Scout CRM](https://scout-srm.s140301228.workers.dev)** — CRM web app + `aiogram` bot + PostgreSQL (RLS) + CSV utilities
   - **[Ctrl-Z Studio](https://ctrl-z-kz.vercel.app)** — commercial web delivery (featured case: [aztecs.kz](https://aztecs.kz))
-- 📄 **[All Projects & Architecture Notes →](#)** *(detailed single-page showcase — coming next)*
+- 📄 **[All Projects & Architecture Notes →](https://chaek1403.github.io/)**
 
 ---
 
 ### 📫 Contacts
 - **Telegram:** [@procot1](https://t.me/procot1)
-- **Email:** `s140301228@gmail.com`
+- **Email:** `warrivex1403@gmail.com`
 - **Portfolio:** [ctrl-z-kz.vercel.app](https://ctrl-z-kz.vercel.app)
 - **Languages:** Russian (Native), English (B1), Kazakh (B1)

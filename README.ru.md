@@ -21,19 +21,19 @@
 ---
 
 ### ⚡ AI-Powered (с поддержкой ИИ)
-*Проектировал, оркестрировал, тестировал на реальной среде и доводил до готовых продуктов с помощью AI:*
+*Проектировал, оркестрировал, тестировал в реальной среде и доводил до готовых продуктов с помощью AI:*
 - **Стек проектов:** `aiohttp`, `aiogram 3.x`, `Telethon`, `Flask`, `PostgreSQL` (Supabase), `SQLite`, `ONNX Runtime`, `PyQt6`, `HTML/CSS/JS`, расширения Chrome (MV3)
 - **Проекты:**
   - **[SoundDJ-AI-Mixer-5.1](https://github.com/Chaek1403/SoundDJ-AI-Mixer-5.1)** — real-time 5.1 аудиопроцессор для Linux (PipeWire + ONNX)
-  - **[Zetta Hikka AI Suite (VAWEIRR)](https://github.com/Chaek1403/VAWEIRR)** — набор AI-модулей с 3–4-этапным prompt chaining и STT
+  - **[Zetta && Hikka AI](https://github.com/Chaek1403/VAWEIRR)** — агрегатор LLM (70+ моделей) в формате телеграм бота и юзербота с доп. функциями.
   - **[Scout CRM](https://scout-srm.s140301228.workers.dev)** — веб-CRM + бот на `aiogram` + PostgreSQL (RLS) + Python CSV-утилиты
   - **[Ctrl-Z Studio](https://ctrl-z-kz.vercel.app)** — коммерческая веб-разработка (кейс: [aztecs.kz](https://aztecs.kz))
-- 📄 **[Подробный разбор всех проектов →](#)** *(одностраничная витрина — добавлю следующим шагом)*
+- 📄 **[Подробный разбор всех проектов →](https://chaek1403.github.io/)**
 
 ---
 
 ### 📫 Контакты
 - **Telegram:** [@procot1](https://t.me/procot1)
-- **Email:** `s140301228@gmail.com`
+- **Email:** `warrivex1403@gmail.com`
 - **Портфолио:** [ctrl-z-kz.vercel.app](https://ctrl-z-kz.vercel.app)
 - **Языки:** Русский (родной), Английский (B1), Казахский (B1)
