@@ -26,7 +26,7 @@
 - **Shipped:**
   - **[SoundDJ-AI-Mixer-5.1](https://github.com/Chaek1403/SoundDJ-AI-Mixer-5.1)** — real-time stereo-to-5.1 PipeWire + ONNX audio upmixer for Linux
   - **[Zetta && Hikka AI](https://github.com/Chaek1403/VAWEIRR)** — LLM aggregator (70+ models) as a Telegram bot and userbot with additional features.
-  - **[Scout CRM](https://scout-srm.s140301228.workers.dev)** — CRM web app + `aiogram` bot + PostgreSQL (RLS) + CSV utilities
+  - **[Scout CRM](https://scout-srm.s140301228.workers.dev)** *(auth required)* — internal CRM web app + `aiogram` bot + PostgreSQL (RLS) + CSV utilities
   - **[Ctrl-Z Studio](https://ctrl-z-kz.vercel.app)** — commercial web delivery (featured case: [aztecs.kz](https://aztecs.kz))
 - 📄 **[All Projects & Architecture Notes →](https://chaek1403.github.io/)**
 
