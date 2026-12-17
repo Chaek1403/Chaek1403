@@ -25,6 +25,7 @@
 - **Project Stack:** `aiohttp`, `aiogram 3.x`, `Telethon`, `Flask`, `PostgreSQL` (Supabase), `SQLite`, `ONNX Runtime`, `PyQt6`, `HTML/CSS/JS`, Chrome Extensions (MV3)
 - **Shipped:**
   - **[SoundDJ-AI-Mixer-5.1](https://github.com/Chaek1403/SoundDJ-AI-Mixer-5.1)** — real-time stereo-to-5.1 PipeWire + ONNX audio upmixer for Linux
+  - **[AliceGPT](https://github.com/Chaek1403/AliceGPT)** — starts ChatGPT Voice from a Yandex Station via a Python server and Chrome extension. PipeWire routes only the call audio to the speaker.
   - **[Zetta && Hikka AI](https://github.com/Chaek1403/VAWEIRR)** — LLM aggregator (70+ models) as a Telegram bot and userbot with additional features.
   - **[Scout CRM](https://scout-srm.s140301228.workers.dev)** *(auth required)* — internal CRM web app + `aiogram` bot + PostgreSQL (RLS) + CSV utilities
   - **[Ctrl-Z Studio](https://ctrl-z-kz.vercel.app)** — commercial web delivery (featured case: [aztecs.kz](https://aztecs.kz))
