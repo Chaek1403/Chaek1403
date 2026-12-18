@@ -24,7 +24,7 @@ Designed and helped develop a Python parser to prepare a medical dataset for a R
 
 ### 🛠️ Hands-On
 - **Languages:** Python (`Pyrogram`), C++ (fundamentals), Java (basics)
-- **Systems & Infra:** Linux (`Arch`, `Ubuntu`), server & hosting setup, API & bot maintenance, networking, PC hardware diagnostics & assembly, Git
+- **Systems & Infra:** Linux (`Arch`, `Ubuntu`), virtualization, server & hosting setup, API & bot maintenance, networking, PC hardware diagnostics & assembly, Git
 - **Workflow:** Task decomposition, log-based root-cause troubleshooting on real OS/hardware
 
 ---
