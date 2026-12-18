@@ -9,7 +9,17 @@
 🎓 Eurasian Technical & Economic College (Software Engineering, 2029)  
 🏢 Ex-Auditor at **IntelSide Analytics** *(Astana Hub Participant, Jun–Sep 2026)*  
 
-> Open to **Internships / Production Practice (Dec 14 – Jan 3)** and **Junior / Trainee** roles in Linux Systems, IT Support (L2), Python Automation, or AI-Powered Product Development.
+> Open to remote **Junior / Trainee** roles in Linux administration, IT support (L2), Python automation or AI-powered product development.
+
+---
+
+### 💼 Experience
+
+**Data Engineering Intern · December 2026**
+
+Designed and helped develop a Python parser to prepare a medical dataset for a RAG system. Processed 1,181 clinical protocols, structured the data, automated quality checks and prepared metadata.
+
+**Stack** — Python, SQLite, HTML, Markdown, JSON.
 
 ---
 
