@@ -31,7 +31,7 @@ Designed and helped develop a Python parser to prepare a medical dataset for a R
 
 ### ⚡ AI-Powered
 *Built, orchestrated, tested in real environments, and shipped into production using AI-assisted development:*
-- **Project Stack:** `aiohttp`, `aiogram 3.x`, `Telethon`, `Flask`, `PostgreSQL` (Supabase), `SQLite`, `ONNX Runtime`, `PyQt6`, `HTML/CSS/JS`, Chrome Extensions (MV3)
+- **Project Stack:** `Python`, `aiohttp`, `aiogram 3.x`, `Telethon`, `Flask`, `PostgreSQL` (Supabase), `SQLite`, `ONNX Runtime`, `PyQt6`, `HTML/CSS/JS`, Chrome Extensions (MV3)
 - **Shipped:**
   - **[SoundDJ-AI-Mixer-5.1](https://github.com/Chaek1403/SoundDJ-AI-Mixer-5.1)** — real-time stereo-to-5.1 PipeWire + ONNX audio upmixer for Linux
   - **[AliceGPT](https://github.com/Chaek1403/AliceGPT)** — a voice command to Yandex Station triggers a Python server to launch Chrome in the background. My extension starts ChatGPT Voice. I use a Fifine microphone, and PipeWire sends only the call audio to the speaker.

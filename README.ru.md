@@ -31,7 +31,7 @@
 
 ### ⚡ AI-Powered (с поддержкой ИИ)
 *Проектировал, оркестрировал, тестировал в реальной среде и доводил до готовых продуктов с помощью AI:*
-- **Стек проектов:** `aiohttp`, `aiogram 3.x`, `Telethon`, `Flask`, `PostgreSQL` (Supabase), `SQLite`, `ONNX Runtime`, `PyQt6`, `HTML/CSS/JS`, расширения Chrome (MV3)
+- **Стек проектов:** `Python`, `aiohttp`, `aiogram 3.x`, `Telethon`, `Flask`, `PostgreSQL` (Supabase), `SQLite`, `ONNX Runtime`, `PyQt6`, `HTML/CSS/JS`, расширения Chrome (MV3)
 - **Проекты:**
   - **[SoundDJ-AI-Mixer-5.1](https://github.com/Chaek1403/SoundDJ-AI-Mixer-5.1)** — real-time 5.1 аудиопроцессор для Linux (PipeWire + ONNX)
   - **[AliceGPT](https://github.com/Chaek1403/AliceGPT)** — по команде с Яндекс Станции сервер на Python запускает Chrome в фоне, а моё расширение включает голосовой режим ChatGPT. Я говорю в микрофон Fifine, а PipeWire направляет на колонку только звук звонка.
