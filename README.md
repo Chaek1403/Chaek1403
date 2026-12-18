@@ -1,11 +1,8 @@
 **English** | [Русский](README.ru.md)
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=1200&color=2F81F7&vCenter=true&width=460&height=42&lines=Hi%2C+I%27m+Daniil+Shevchenko!" alt="Hi, I'm Daniil Shevchenko!" />
-</p>
+![Daniil Shevchenko — Almaty](assets/almaty-en.svg)
 
 👨‍💻 IT Student & Systems-Focused Builder  
-📍 Almaty, Kazakhstan  
 🎓 Eurasian Technical & Economic College (Software Engineering, 2029)  
 🏢 Ex-Auditor at **IntelSide Analytics** *(Astana Hub Participant, Jun–Sep 2026)*  
 
@@ -18,6 +15,8 @@
 **Data Engineering Intern · December 2026**
 
 Designed and helped develop a Python parser to prepare a medical dataset for a RAG system. Processed 1,181 clinical protocols, structured the data, automated quality checks and prepared metadata.
+
+![1,181 HTML pages → Python → Markdown and JSON](assets/parser-en.svg)
 
 **Stack** — Python, SQLite, HTML, Markdown, JSON.
 
